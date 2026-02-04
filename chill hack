@@ -1,0 +1,149 @@
+--[=[
+ d888b  db    db d888888b      .d888b.      db      db    db  .d8b.  
+88' Y8b 88    88   `88'        VP  `8D      88      88    88 d8' `8b 
+88      88    88    88            odD'      88      88    88 88ooo88 
+88  ooo 88    88    88          .88'        88      88    88 88~~~88 
+88. ~8~ 88b  d88   .88.        j88.         88booo. 88b  d88 88   88    @uniquadev
+ Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
+
+designed using localmaze gui creator
+]=]
+
+-- Instances: 14 | Scripts: 2 | Modules: 0 | Tags: 0
+local LMG2L = {};
+
+-- Players.Ecernity.PlayerGui.ScreenGui
+LMG2L["ScreenGui_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["ScreenGui_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame
+LMG2L["Frame_2"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["Frame_2"]["Active"] = true;
+LMG2L["Frame_2"]["BorderSizePixel"] = 0;
+LMG2L["Frame_2"]["BackgroundColor3"] = Color3.fromRGB(190, 255, 249);
+LMG2L["Frame_2"]["ClipsDescendants"] = true;
+LMG2L["Frame_2"]["Size"] = UDim2.new(0, 240, 0, 186);
+LMG2L["Frame_2"]["Position"] = UDim2.new(0, 36, 0, 104);
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.UICorner
+LMG2L["UICorner_3"] = Instance.new("UICorner", LMG2L["Frame_2"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.UIDragDetector
+LMG2L["UIDragDetector_4"] = Instance.new("UIDragDetector", LMG2L["Frame_2"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.chill hack 
+LMG2L["chill hack _5"] = Instance.new("TextLabel", LMG2L["Frame_2"]);
+LMG2L["chill hack _5"]["Active"] = true;
+LMG2L["chill hack _5"]["BorderSizePixel"] = 0;
+LMG2L["chill hack _5"]["TextSize"] = 14;
+LMG2L["chill hack _5"]["BackgroundColor3"] = Color3.fromRGB(163, 255, 242);
+LMG2L["chill hack _5"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["chill hack _5"]["RichText"] = true;
+LMG2L["chill hack _5"]["Size"] = UDim2.new(0, 224, 0, 16);
+LMG2L["chill hack _5"]["ClipsDescendants"] = true;
+LMG2L["chill hack _5"]["Text"] = [[chill hack]];
+LMG2L["chill hack _5"]["Name"] = [[chill hack ]];
+LMG2L["chill hack _5"]["Position"] = UDim2.new(0, 8, 0, 8);
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.chill hack .UICorner
+LMG2L["UICorner_6"] = Instance.new("UICorner", LMG2L["chill hack _5"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.credit:Ecernity
+LMG2L["credit:Ecernity_7"] = Instance.new("TextLabel", LMG2L["Frame_2"]);
+LMG2L["credit:Ecernity_7"]["Active"] = true;
+LMG2L["credit:Ecernity_7"]["BorderSizePixel"] = 0;
+LMG2L["credit:Ecernity_7"]["TextSize"] = 12;
+LMG2L["credit:Ecernity_7"]["BackgroundColor3"] = Color3.fromRGB(197, 255, 251);
+LMG2L["credit:Ecernity_7"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["credit:Ecernity_7"]["Size"] = UDim2.new(0, 228, 0, 16);
+LMG2L["credit:Ecernity_7"]["ClipsDescendants"] = true;
+LMG2L["credit:Ecernity_7"]["Text"] = [[credit:Ecernity]];
+LMG2L["credit:Ecernity_7"]["Name"] = [[credit:Ecernity]];
+LMG2L["credit:Ecernity_7"]["Position"] = UDim2.new(0, 6, 0, 166);
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.credit:Ecernity.UICorner
+LMG2L["UICorner_8"] = Instance.new("UICorner", LMG2L["credit:Ecernity_7"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.Cracked Rc7
+LMG2L["Cracked Rc7_9"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["Cracked Rc7_9"]["BorderSizePixel"] = 0;
+LMG2L["Cracked Rc7_9"]["TextSize"] = 10;
+LMG2L["Cracked Rc7_9"]["BackgroundColor3"] = Color3.fromRGB(220, 255, 252);
+LMG2L["Cracked Rc7_9"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["Cracked Rc7_9"]["Size"] = UDim2.new(0, 216, 0, 56);
+LMG2L["Cracked Rc7_9"]["ClipsDescendants"] = true;
+LMG2L["Cracked Rc7_9"]["Text"] = [[Cracked Rc7]];
+LMG2L["Cracked Rc7_9"]["Name"] = [[Cracked Rc7]];
+LMG2L["Cracked Rc7_9"]["Position"] = UDim2.new(0, 14, 0, 98);
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.Cracked Rc7.UICorner
+LMG2L["UICorner_a"] = Instance.new("UICorner", LMG2L["Cracked Rc7_9"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.Cracked Rc7.LocalScript
+LMG2L["LocalScript_b"] = Instance.new("LocalScript", LMG2L["Cracked Rc7_9"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.anonymous particle
+LMG2L["anonymous particle_c"] = Instance.new("TextButton", LMG2L["Frame_2"]);
+LMG2L["anonymous particle_c"]["BorderSizePixel"] = 0;
+LMG2L["anonymous particle_c"]["TextSize"] = 10;
+LMG2L["anonymous particle_c"]["BackgroundColor3"] = Color3.fromRGB(228, 255, 255);
+LMG2L["anonymous particle_c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+LMG2L["anonymous particle_c"]["Size"] = UDim2.new(0, 216, 0, 56);
+LMG2L["anonymous particle_c"]["ClipsDescendants"] = true;
+LMG2L["anonymous particle_c"]["Text"] = [[anonymous particle]];
+LMG2L["anonymous particle_c"]["Name"] = [[anonymous particle]];
+LMG2L["anonymous particle_c"]["Position"] = UDim2.new(0, 14, 0, 32);
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.anonymous particle.UICorner
+LMG2L["UICorner_d"] = Instance.new("UICorner", LMG2L["anonymous particle_c"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.anonymous particle.LocalScript
+LMG2L["LocalScript_e"] = Instance.new("LocalScript", LMG2L["anonymous particle_c"]);
+
+
+
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.Cracked Rc7.LocalScript
+local function C_b()
+	local script = LMG2L["LocalScript_b"];
+	local button = script.Parent	
+	button.MouseButton1Click:Connect(function()	
+	loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Cracked-RC7-63620"))()	
+	end)	
+end;
+task.spawn(C_b);
+-- Players.Ecernity.PlayerGui.ScreenGui.Frame.anonymous particle.LocalScript
+local function C_e()
+	local script = LMG2L["LocalScript_e"];
+	local button = script.Parent	
+	button.MouseButton1Click:Connect(function()	
+	for i, v in pairs(game.Players:GetChildren()) do	
+	emit = Instance.new("ParticleEmitter")	
+	emit.Parent = v.Character.Torso	
+	emit.Texture = "http://www.roblox.com/asset/?id=127476787"	
+	emit.VelocitySpread = 50	
+	end	
+	end)	
+end;
+task.spawn(C_e);
+
+return LMG2L["ScreenGui_1"], require;
